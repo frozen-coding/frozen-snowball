@@ -1,0 +1,20 @@
+{
+  "version": "1.3.0",
+  "date": "2026-12-23",
+  "news": [
+    "Das Spiel holt sich neue Versionen ab jetzt beim Start von selbst",
+    "Im Menü steht unten rechts, welche Version du spielst"
+  ],
+  "shell": 1,
+  "pack": {
+    "url": "frozen-snowball-1.3.0.pack",
+    "size": 626953,
+    "sha256": "6ec310b66ef0b555cbe14e369281452b9fcd45377b6a1c224d8d10b90df742ae"
+  },
+  "full": {
+    "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
+    "size": 116857725,
+    "sha256": "237af37f9e1219825a36b727cae9875d0594931d3b795b62df43720fc4f5ccdd"
+  },
+  "next": ""
+}

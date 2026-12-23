@@ -1,0 +1,2 @@
+*.pack binary
+update/update.json text eol=lf
