@@ -1,15 +1,17 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "date": "2026-12-23",
   "news": [
-    "Das Spiel holt sich neue Versionen ab jetzt beim Start von selbst",
-    "Im Menü steht unten rechts, welche Version du spielst"
+    "Neue Anzeige: eckige Leisten mit deinem Gesicht, Schneebälle unten in der Mitte, Steuerung mit Tab einblenden",
+    "Meteor-Modus im Pinguin-Rennen: Mit Topspeed glühst du 3 Sekunden und brichst durch Hindernisse",
+    "Neue Tricks: Doppelsprung mit Jubel und Bunny Hop mit Turbo nach der Rolle",
+    "Kurvigere Strecke mit Wal, Delfinen und Skifahrer. Unter Wasser: Leertaste hoch, Shift runter"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.3.0.pack",
-    "size": 626953,
-    "sha256": "6ec310b66ef0b555cbe14e369281452b9fcd45377b6a1c224d8d10b90df742ae"
+    "url": "frozen-snowball-1.4.0.pack",
+    "size": 641296,
+    "sha256": "e2fc7c8a7eee05facbea86d319400f874caaa1c1658d34277ee6ff4bff8b0bd2"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
