@@ -1,17 +1,17 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "date": "2026-12-24",
   "news": [
-    "Drei neue Maps: Surf vor der Riesenwelle weg, rutsch den Vulkan runter, während die Lava dich jagt, oder rase nachts mit dem Schlitten durch die Weihnachtsstadt",
-    "Der Berg ist dreimal so lang, mit Windkanonen, Gletscherspalten, Eisgrotte und Halfpipe",
-    "Sechs Items in Geschenkboxen, dazu das Loser-Schild mit T",
-    "Weltweites Leaderboard je Map und Nochmal spielen ohne Lobby, auch nach der Schneeballschlacht"
+    "Riesenwelle: klares Wasser mit Riff und Wellen, die du hochfahren kannst",
+    "Vulkan: Lavabrocken und eine Kanone",
+    "Weihnachtsstadt: großes Finale mit der Riesenkugel",
+    "Online: Niemand fliegt mehr aus dem Raum, wenn eine Map lange lädt"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.5.0.pack",
-    "size": 759618,
-    "sha256": "f37346fa438c3a542e82094ed04d20d832bf9c2837ead556a9d9afa95af854d0"
+    "url": "frozen-snowball-1.6.0.pack",
+    "size": 776332,
+    "sha256": "67632bc0613da11dfaa39a414f62d03c7281251d2dfd5dda8dfeb137c30de97c"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
