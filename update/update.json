@@ -1,17 +1,17 @@
 {
-  "version": "1.7.0",
-  "date": "2026-12-24",
+  "version": "1.8.0",
+  "date": "2026-12-25",
   "news": [
-    "Riesenwelle: Wasserfälle an den großen Wellen mit Wellen-Turbo und tiefere Strudel",
-    "Vulkan: Diamanten und Eruptionen",
-    "Weniger Münzen, dafür mehr Tempo",
-    "Größeres Sichtfeld"
+    "Charaktererstellung: Mann oder Frau, mit Wimpern und vier neuen Frisuren",
+    "Sechs Pinguine zur Auswahl, vier davon mit Wimpern",
+    "Welle, Lava und Kugel schieben Nachzügler an, statt sie zu verschlucken",
+    "Maus-Empfindlichkeit in den Optionen und direkt im Pausenmenü"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.7.0.pack",
-    "size": 779556,
-    "sha256": "90148dcbf9f010505ba03b5ee8e082fbbd938f541eb13b8066a2ba842ac84959"
+    "url": "frozen-snowball-1.8.0.pack",
+    "size": 783433,
+    "sha256": "f0129fe4045c66cc729fc584770869f87106ae7dc187671e14923d47754abea9"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
