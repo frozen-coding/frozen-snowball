@@ -1,17 +1,17 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "date": "2026-12-24",
   "news": [
-    "Riesenwelle: klares Wasser mit Riff und Wellen, die du hochfahren kannst",
-    "Vulkan: Lavabrocken und eine Kanone",
-    "Weihnachtsstadt: großes Finale mit der Riesenkugel",
-    "Online: Niemand fliegt mehr aus dem Raum, wenn eine Map lange lädt"
+    "Riesenwelle: Wasserfälle an den großen Wellen mit Wellen-Turbo und tiefere Strudel",
+    "Vulkan: Diamanten und Eruptionen",
+    "Weniger Münzen, dafür mehr Tempo",
+    "Größeres Sichtfeld"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.6.0.pack",
-    "size": 776332,
-    "sha256": "67632bc0613da11dfaa39a414f62d03c7281251d2dfd5dda8dfeb137c30de97c"
+    "url": "frozen-snowball-1.7.0.pack",
+    "size": 779556,
+    "sha256": "90148dcbf9f010505ba03b5ee8e082fbbd938f541eb13b8066a2ba842ac84959"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
