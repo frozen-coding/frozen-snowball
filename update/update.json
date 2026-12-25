@@ -1,17 +1,19 @@
 {
-  "version": "2.2.0",
+  "version": "3.0.0",
   "date": "2026-12-25",
   "news": [
-    "Neues Spiel Pinguin-Picasso: Alle malen dasselbe Thema, dann stimmt ihr mit Fischen ab",
-    "Eiskalter Gletscher: Mit Shift haltet ihr andere fest und schleudert sie weg, mit F kickt ihr sie von der Kante",
-    "Die Pinguine sind schneller, und die Scholle schmilzt ganz langsam",
-    "Wolkenkratzer-City: neuer Kick mit Shift"
+    "Neuer Name: Frozen Party Games, mit komplett neuem Look",
+    "Nur noch Pinguine, mit riesigem Editor",
+    "Neues Spiel: Eis-Air-Hockey",
+    "Pinguin-Picasso: Porträt zu zweit, Farbkreis und Robben",
+    "Heiße Schokolade: fünf schnelle Schneebälle aus dem Schnabel",
+    "Win-Animationen für den Sieger"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-2.2.0.pack",
-    "size": 959111,
-    "sha256": "768255641f33a6e4094d151be7d6d9d4d8863a4233efcd16cfa399c144e8c077"
+    "url": "frozen-snowball-3.0.0.pack",
+    "size": 10442354,
+    "sha256": "f153b3be228c5363a03bc9599cc8602a9fe911ee50c6006757283c353d0539e6"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
