@@ -1,15 +1,18 @@
 {
-  "version": "1.9.0",
+  "version": "2.0.0",
   "date": "2026-12-25",
   "news": [
-    "Neue Map Wolkenkratzer-City: mit Netzen durch die Hochhäuser schwingen und Saltos schlagen",
-    "Die Weihnachtsstadt macht dafür erst mal Pause"
+    "Neues Spiel Eiskalter Gletscher: Wer bleibt am längsten auf der kippenden Eisscholle?",
+    "Wolkenkratzer-City umgebaut: Linksklick Netz links, Rechtsklick Netz rechts, perfektes Loslassen gibt extra Schwung",
+    "Neue Abschnitte: Baustelle mit Kränen, U-Bahn, Leuchtreklamen-Platz und Sturzflug ins Ziel",
+    "Neue Items in der City: Netzschuss und Trillerpfeife mit Heli",
+    "Ein riesiges Nashorn jagt euch durch die Stadt"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.9.0.pack",
-    "size": 836476,
-    "sha256": "901dd755b4ce53e8c5d13f007a5ca5ace1c2b947f555db9c36ca5348f0c87ad0"
+    "url": "frozen-snowball-2.0.0.pack",
+    "size": 891598,
+    "sha256": "1cdcc22cd96cc3c4c086e822980b99e6606c8795aa017f55a088125c73071ad8"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
