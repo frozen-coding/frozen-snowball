@@ -1,17 +1,15 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "date": "2026-12-25",
   "news": [
-    "Charaktererstellung: Mann oder Frau, mit Wimpern und vier neuen Frisuren",
-    "Sechs Pinguine zur Auswahl, vier davon mit Wimpern",
-    "Welle, Lava und Kugel schieben Nachzügler an, statt sie zu verschlucken",
-    "Maus-Empfindlichkeit in den Optionen und direkt im Pausenmenü"
+    "Neue Map Wolkenkratzer-City: mit Netzen durch die Hochhäuser schwingen und Saltos schlagen",
+    "Die Weihnachtsstadt macht dafür erst mal Pause"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-1.8.0.pack",
-    "size": 783433,
-    "sha256": "f0129fe4045c66cc729fc584770869f87106ae7dc187671e14923d47754abea9"
+    "url": "frozen-snowball-1.9.0.pack",
+    "size": 836476,
+    "sha256": "901dd755b4ce53e8c5d13f007a5ca5ace1c2b947f555db9c36ca5348f0c87ad0"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
