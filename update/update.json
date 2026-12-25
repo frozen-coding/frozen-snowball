@@ -1,18 +1,18 @@
 {
-  "version": "3.2.0",
-  "date": "2026-12-25",
+  "version": "3.3.0",
+  "date": "2026-12-26",
   "news": [
-    "Freunde: über Name und Tag adden, mit Status und eigenem Spruch, per Rechtsklick einladen",
-    "Kamerastudio: Fotos mit deinen Freunden an Orten aus den Spielen",
-    "Pinguin-Post: Bilder an Freunde schicken",
-    "Umkleide mit neuen Outfits und Emotes",
-    "F2 macht im Spiel ein Foto, im Fotoalbum behältst oder verwirfst du es"
+    "Siegesserien: Air Hockey, Gletscher und Schneeballschlacht zählen jetzt fürs Leaderboard auf frozxn.io",
+    "Dein Pinguin aus der Umkleide steht auf dem Leaderboard",
+    "Neue Möwe beim Gletscher und beim Pinguin-Rutschen",
+    "Alle Spiele laufen flüssiger",
+    "Klare Regeln für Namen: frozxn.io/regeln"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-3.2.0.pack",
-    "size": 11113763,
-    "sha256": "2a889f92fb876c1c1fc2f52ae173140749693a21c3db96a30e4bc6810287d5b7"
+    "url": "frozen-snowball-3.3.0.pack",
+    "size": 11123594,
+    "sha256": "c2c22b5e4fadebbfcf0298e6a9447667138902b723c1277422f562a4ecdb4a4b"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v3.1.0/Frozen-Snowball-Setup.exe",
