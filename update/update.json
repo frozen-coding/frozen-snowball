@@ -1,24 +1,23 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "date": "2026-12-25",
   "news": [
-    "Aufgeräumtes Hauptmenü: alle Spiele unter Party Games",
-    "Fotoalbum an der Wäscheleine, mit Herz für deine Favoriten",
-    "Clip und Bilder vor jedem Spiel",
-    "Fünf neue Startszenen: Kuss, Brille, Welcome-Schild und mehr",
-    "Pinguin, Robbe und Eisbär werden traurig, wenn du gehen willst",
-    "Air Hockey: Arcade und Klassisch lassen sich in der Lobby umstellen"
+    "Freunde: über Name und Tag adden, mit Status und eigenem Spruch, per Rechtsklick einladen",
+    "Kamerastudio: Fotos mit deinen Freunden an Orten aus den Spielen",
+    "Pinguin-Post: Bilder an Freunde schicken",
+    "Umkleide mit neuen Outfits und Emotes",
+    "F2 macht im Spiel ein Foto, im Fotoalbum behältst oder verwirfst du es"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-3.1.0.pack",
-    "size": 10855402,
-    "sha256": "07de17a2773f6b21b46d5c7f1f70678308a5e8d1fc5cb3fcbad2517ffc642931"
+    "url": "frozen-snowball-3.2.0.pack",
+    "size": 11113763,
+    "sha256": "2a889f92fb876c1c1fc2f52ae173140749693a21c3db96a30e4bc6810287d5b7"
   },
   "full": {
-    "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
-    "size": 116857725,
-    "sha256": "237af37f9e1219825a36b727cae9875d0594931d3b795b62df43720fc4f5ccdd"
+    "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v3.1.0/Frozen-Snowball-Setup.exe",
+    "size": 126975145,
+    "sha256": "9f2804c52fb4e4ef7db67a21a3271ba4183288814e2c4a68709601dda6215199"
   },
   "next": ""
 }
