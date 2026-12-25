@@ -1,19 +1,19 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "date": "2026-12-25",
   "news": [
-    "Neuer Name: Frozen Party Games, mit komplett neuem Look",
-    "Nur noch Pinguine, mit riesigem Editor",
-    "Neues Spiel: Eis-Air-Hockey",
-    "Pinguin-Picasso: Porträt zu zweit, Farbkreis und Robben",
-    "Heiße Schokolade: fünf schnelle Schneebälle aus dem Schnabel",
-    "Win-Animationen für den Sieger"
+    "Aufgeräumtes Hauptmenü: alle Spiele unter Party Games",
+    "Fotoalbum an der Wäscheleine, mit Herz für deine Favoriten",
+    "Clip und Bilder vor jedem Spiel",
+    "Fünf neue Startszenen: Kuss, Brille, Welcome-Schild und mehr",
+    "Pinguin, Robbe und Eisbär werden traurig, wenn du gehen willst",
+    "Air Hockey: Arcade und Klassisch lassen sich in der Lobby umstellen"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-3.0.0.pack",
-    "size": 10442354,
-    "sha256": "f153b3be228c5363a03bc9599cc8602a9fe911ee50c6006757283c353d0539e6"
+    "url": "frozen-snowball-3.1.0.pack",
+    "size": 10855402,
+    "sha256": "07de17a2773f6b21b46d5c7f1f70678308a5e8d1fc5cb3fcbad2517ffc642931"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
