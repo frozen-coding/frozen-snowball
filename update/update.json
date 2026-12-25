@@ -1,18 +1,17 @@
 {
-  "version": "2.0.0",
+  "version": "2.2.0",
   "date": "2026-12-25",
   "news": [
-    "Neues Spiel Eiskalter Gletscher: Wer bleibt am längsten auf der kippenden Eisscholle?",
-    "Wolkenkratzer-City umgebaut: Linksklick Netz links, Rechtsklick Netz rechts, perfektes Loslassen gibt extra Schwung",
-    "Neue Abschnitte: Baustelle mit Kränen, U-Bahn, Leuchtreklamen-Platz und Sturzflug ins Ziel",
-    "Neue Items in der City: Netzschuss und Trillerpfeife mit Heli",
-    "Ein riesiges Nashorn jagt euch durch die Stadt"
+    "Neues Spiel Pinguin-Picasso: Alle malen dasselbe Thema, dann stimmt ihr mit Fischen ab",
+    "Eiskalter Gletscher: Mit Shift haltet ihr andere fest und schleudert sie weg, mit F kickt ihr sie von der Kante",
+    "Die Pinguine sind schneller, und die Scholle schmilzt ganz langsam",
+    "Wolkenkratzer-City: neuer Kick mit Shift"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-2.0.0.pack",
-    "size": 891598,
-    "sha256": "1cdcc22cd96cc3c4c086e822980b99e6606c8795aa017f55a088125c73071ad8"
+    "url": "frozen-snowball-2.2.0.pack",
+    "size": 959111,
+    "sha256": "768255641f33a6e4094d151be7d6d9d4d8863a4233efcd16cfa399c144e8c077"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v1.3.0/Frozen-Snowball-Setup.exe",
