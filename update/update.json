@@ -1,18 +1,16 @@
 {
-  "version": "3.3.0",
+  "version": "3.4.0",
   "date": "2026-12-26",
   "news": [
-    "Siegesserien: Air Hockey, Gletscher und Schneeballschlacht zählen jetzt fürs Leaderboard auf frozxn.io",
-    "Dein Pinguin aus der Umkleide steht auf dem Leaderboard",
-    "Neue Möwe beim Gletscher und beim Pinguin-Rutschen",
-    "Alle Spiele laufen flüssiger",
-    "Klare Regeln für Namen: frozxn.io/regeln"
+    "Neues Spiel: Eiswürfel stacken, bis zu viert",
+    "Eisblöcke fangen, den Turm halten und um die Wette bauen",
+    "Allein gegen NPCs oder online mit Freunden"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-3.3.0.pack",
-    "size": 11123594,
-    "sha256": "c2c22b5e4fadebbfcf0298e6a9447667138902b723c1277422f562a4ecdb4a4b"
+    "url": "frozen-snowball-3.4.0.pack",
+    "size": 12893015,
+    "sha256": "d15298a5aabe10754ba2da50c3039bf8f92992665bafa53cf2f9731a0647b90e"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v3.1.0/Frozen-Snowball-Setup.exe",
