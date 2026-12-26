@@ -1,19 +1,19 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "date": "2026-12-26",
   "news": [
     "Schneeballschlacht: Kontern! Schaufel im richtigen Moment und der Ball fliegt schneller zurück",
+    "Rund ums Feld liegen Eislöcher, aus denen die Robbe springt, und manchmal ist es nur ein Fisch",
     "Schaufeln klappt jetzt im Laufen",
-    "Eine Robbe taucht aus dem Eisloch auf und rutscht quer übers Feld",
     "In den letzten 30 Sekunden wird das Feld enger",
     "Die Wand beim Matchball schleudert jetzt auch Pinguine zurück",
     "Fotos heißen nach den Spielern und dem Ort"
   ],
   "shell": 1,
   "pack": {
-    "url": "frozen-snowball-3.5.0.pack",
-    "size": 12904021,
-    "sha256": "46954abcedc12c0dc8c8e88809d880df0583deb66818dfc6016833aa682701a8"
+    "url": "frozen-snowball-3.5.1.pack",
+    "size": 12905218,
+    "sha256": "28b092b810527ed8becd815b316cbbbbbbb9c621923f50a9c601cc3302f6b2bb"
   },
   "full": {
     "url": "https://github.com/frozen-coding/frozen-snowball/releases/download/v3.1.0/Frozen-Snowball-Setup.exe",
